@@ -2,7 +2,7 @@
 
 <!-- markdownlint-disable MD013 MD033 -->
 
-I make things to help people.
+I make things to help people. Right now that's [EaveSide](https://eaveside.com), software for roofing companies, and [Cuidaro](https://cuidaro.com), staff scheduling for medical practices. On the side I make the Mac apps and developer tools below.
 
 [LinkedIn](https://www.linkedin.com/in/luke-fairbanks)
 
