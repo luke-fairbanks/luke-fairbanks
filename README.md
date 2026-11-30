@@ -6,7 +6,17 @@ I make things to help people. Right now that's [EaveSide](https://eaveside.com),
 
 [LinkedIn](https://www.linkedin.com/in/luke-fairbanks)
 
-## Projects
+## Products
+
+### [EaveSide](https://eaveside.com)
+
+Software for roofing companies, plus a team that helps the owners run them. The software covers leads, jobs, estimates and pricing.
+
+### [Cuidaro](https://cuidaro.com)
+
+Staff scheduling for medical practices. Start from your usual week, fill the open shifts, send the schedule to everyone's phone, and handle time-off requests with the whole week in view.
+
+## Side projects
 
 ### [Switchboard](https://github.com/luke-fairbanks/switchboard)
 
