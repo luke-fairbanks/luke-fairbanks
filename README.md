@@ -2,7 +2,7 @@
 
 <!-- markdownlint-disable MD013 MD033 -->
 
-I study computer science at BYU and work on the Innovation Team at eAssist Dental Solutions. On my own time I make small Mac apps and tools for working with coding agents like Claude Code and Codex. Most of them started as something that kept bugging me.
+I make things to help people.
 
 [LinkedIn](https://www.linkedin.com/in/luke-fairbanks)
 
